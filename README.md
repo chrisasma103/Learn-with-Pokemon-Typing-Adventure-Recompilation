@@ -39,6 +39,8 @@ Note that this is vibe-coded, so you may want to stay away if that bothers you. 
 
 ## How to Build & Run
 
+Download the repository, then run either the Linux steps or Windows steps depending on your operating system.
+
 ### Linux
 1. Place your Europe (`UZPP`) `.nds` ROM into this folder (any filename works — it is auto-detected by its `UZPP` header).
 2. Run the Linux builder:
